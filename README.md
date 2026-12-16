@@ -11,7 +11,7 @@ StillScans — A QR code service built around one promise: your code never dies.
 Snip — A native macOS app for Apple silicon: screenshot any equation on screen and get clean LaTeX on your clipboard.
 Resonate — Co-founder and technical lead of a Flutter-based mobile health platform accepted into Harvard's H2A HealthLab Accelerator.
 🔬 Research
-LLM energy consumption — Co-authoring "From Caveman to Expert Analyst" as a Vanderbilt Data Science AI Summer Fellow (DSSG program).
+LLM energy consumption — Contributed to research on LLM energy consumption as a Vanderbilt DSSG Summer Fellow.
 TibiaQC — ML anomaly-detection pipeline for NIH-related imaging research, with a CLI of chainable subcommands for reproducible QC workflows.
 Computational nanoscience — Research assistant in Dr. Kálmán Varga's group using TDDFT to simulate light–matter interactions, molecular collisions, and Coulomb explosions.
  
