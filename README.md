@@ -5,14 +5,20 @@ Software engineer who ships production systems end to end, from multi-tenant Saa
 I'm a senior at Vanderbilt University triple-majoring in Computer Science, Mathematics, and Physics (graduating May 2027), and was a software engineering intern at MillStreetLabs (Summer and Fall 2026), where I build the platform behind a vertical SaaS + payments product for the self-storage industry.
 
 <p> <a href="https://rojinsharma.com"><img src="https://img.shields.io/badge/Portfolio-rojinsharma.com-000?style=for-the-badge&logo=vercel&logoColor=white" /></a> <a href="https://www.linkedin.com/in/rojinsharma/"><img src="https://img.shields.io/badge/LinkedIn-Rojin%20Sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="mailto:rojin.sharma@vanderbilt.edu"><img src="https://img.shields.io/badge/Email-rojin.sharma@vanderbilt.edu-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a> <a href="https://orcid.org/0009-0008-8720-1767"><img src="https://img.shields.io/badge/ORCID-0009--0008--8720--1767-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a> </p>
+
 **Recent experience**
+
 **MillStreetLabs / simplestorage.io** — Software Engineering Intern (Summer–Fall 2026). Worked on a self-storage SaaS + payments platform: led a 10-phase migration to a typed router-factory architecture, refactored JWT auth, introduced dependency injection (tsyringe) over a hexagonal backend, and built lease management and work-item systems on Node.js, TypeScript, and Postgres (Neon). Owned messaging infrastructure — taking Twilio A2P 10DLC registration through to approval, plus SMTP2GO email tracking, WhatsApp Business onboarding, and notifications via Twilio and Novu — and built AI automation for lead generation and outreach.
 
 🛠 **Projects**
 StillScans — A QR code service built around one promise: your code never dies. Live with a free "will my QR code expire?" checker and permanent dynamic codes with scan analytics. (TypeScript)
+
 Snip — A native macOS app for Apple silicon: screenshot any equation on screen and get clean LaTeX on your clipboard.
-Resonate — Co-founder and technical lead of a Flutter-based mobile health platform accepted into Harvard's H2A HealthLab Accelerator.
+
+Resonate — technical lead of a Flutter-based mobile health platform accepted into Harvard's H2A HealthLab Accelerator.
+
 🔬 Research
+
 LLM energy consumption — Contributed to research on LLM energy consumption as a Vanderbilt DSSG Summer Fellow.
 TibiaQC — ML anomaly-detection pipeline for NIH-related imaging research, with a CLI of chainable subcommands for reproducible QC workflows.
 Computational nanoscience — Research assistant in Dr. Kálmán Varga's group using TDDFT to simulate light–matter interactions, molecular collisions, and Coulomb explosions.
