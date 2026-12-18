@@ -2,7 +2,7 @@
 
 Software engineer who ships production systems end to end, from multi-tenant SaaS backends and payments infrastructure to ML pipelines and indie products people actually use.
 
-I'm a senior at Vanderbilt University triple-majoring in Computer Science, Mathematics, and Physics (graduating May 2027), and was a software engineering intern at MillStreetLabs (Summer and Fall 2026), where I build the platform behind a vertical SaaS + payments product for the self-storage industry.
+I'm a senior at Vanderbilt University triple-majoring in Computer Science, Mathematics, and Physics (graduating May 2027), and was a software engineering intern at MillStreetLabs (Summer and Fall 2026), where I built the platform behind a vertical SaaS + payments product for the self-storage industry.
 
 <p> <a href="https://rojinsharma.com"><img src="https://img.shields.io/badge/Portfolio-rojinsharma.com-000?style=for-the-badge&logo=vercel&logoColor=white" /></a> <a href="https://www.linkedin.com/in/rojinsharma/"><img src="https://img.shields.io/badge/LinkedIn-Rojin%20Sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="mailto:rojin.sharma@vanderbilt.edu"><img src="https://img.shields.io/badge/Email-rojin.sharma@vanderbilt.edu-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a> <a href="https://orcid.org/0009-0008-8720-1767"><img src="https://img.shields.io/badge/ORCID-0009--0008--8720--1767-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a> </p>
 
